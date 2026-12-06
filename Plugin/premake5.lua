@@ -49,4 +49,8 @@ project "unity-tinybvh-plugin"
         path.join(ROOT_DIR, "include/**.h")
     }
 
+    filter "action:vs*"
+        -- tinybvh uses constexpr array bounds inside lambdas.
+        buildoptions { "/Zc:lambda" }
+
     filter {}

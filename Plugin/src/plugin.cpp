@@ -2,6 +2,8 @@
 #include <mutex>
 #include <vector>
 
+// RayIntersection.compute reads four float4 blocks per CWBVH triangle.
+#define CWBVH_COMPRESSED_TRIS
 #define TINYBVH_IMPLEMENTATION
 #include "tinybvh/tiny_bvh.h"
 #include "plugin.h"
